@@ -1,0 +1,22 @@
+{
+  "name": "pump-bug-bounty-poc",
+  "version": "1.0.0",
+  "description": "PoC for pump.fun claim_cashback non-signer vulnerability",
+  "main": "exploit_claim_cashback.js",
+  "scripts": {
+    "test": "node exploit_claim_cashback.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "@solana/spl-token": "^0.4.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "solana",
+    "pump.fun",
+    "bug-bounty",
+    "security"
+  ]
+}
