@@ -1,0 +1,96 @@
+name: Bug Report
+description: Submit a new bug finding for pump.fun programs
+title: "[Bug] "
+labels: ["bug"]
+assignees: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## ⚠️ Confidentiality Notice
+        This is a responsible disclosure repository. Do NOT include any information that could help attackers exploit vulnerabilities on mainnet.
+        All findings are for **devnet** only.
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Estimated severity of the bug
+      options:
+        - Critical (9.0-10.0)
+        - High (7.0-8.9)
+        - Medium (4.0-6.9)
+        - Low (0.1-3.9)
+        - Informational
+    validations:
+      required: true
+
+  - type: dropdown
+    id: program
+    attributes:
+      label: Affected Program
+      description: Which pump.fun program is affected?
+      options:
+        - pump (6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P)
+        - pump_amm (pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA)
+        - pump_fees (pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ)
+        - Multiple programs
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: instruction
+    attributes:
+      label: Instruction Name
+      description: Name of the vulnerable instruction (e.g., claim_cashback)
+      placeholder: claim_cashback
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Vulnerability Description
+      description: Detailed technical description of the bug
+      placeholder: |
+        Describe the vulnerability:
+        1. What is the root cause?
+        2. What account(s) are affected?
+        3. What is the expected vs actual behavior?
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact Assessment
+      description: What is the potential impact if exploited?
+      placeholder: |
+        - Financial impact
+        - User impact
+        - Platform impact
+    validations:
+      required: true
+
+  - type: textarea
+    id: poc
+    attributes:
+      label: Proof of Concept
+      description: PoC code or steps to reproduce
+      placeholder: |
+        ```javascript
+        // Your PoC code here
+        ```
+    validations:
+      required: true
+
+  - type: input
+    id: fix
+    attributes:
+      label: Recommended Fix
+      description: Suggested code change to fix the vulnerability
+      placeholder: |
+        Rust code change:
+        BEFORE:
+        AFTER:

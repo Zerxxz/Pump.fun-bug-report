@@ -1,0 +1,77 @@
+name: Immunefi Submission
+description: Format for submitting findings to Immunefi
+title: "[Immunefi] "
+labels: ["immunefi-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Immunefi Submission Template
+        Use this template when submitting to [Immunefi](https://immunefi.com/).
+
+  - type: input
+    id: title
+    attributes:
+      label: Finding Title
+      placeholder: "[program] instruction - short description"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: asset-type
+    attributes:
+      label: Asset Type
+      options:
+        - Blockchain
+        - Smart Contract
+        - Website/App
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity (Immunefi Scale)
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+        - None (Informational)
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+
+  - type: textarea
+    id: poc
+    attributes:
+      label: Proof of Concept
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+    validations:
+      required: true
+
+  - type: textarea
+    id: fix
+    attributes:
+      label: Remediation Suggestion
+    validations:
+      required: true
+
+  - type: input
+    id: environmment
+    attributes:
+      label: Environment
+      description: Devnet or mainnet?
+      placeholder: Devnet only

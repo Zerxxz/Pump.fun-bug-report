@@ -1,0 +1,24 @@
+{
+  "name": "pumpfun-bug-bounty",
+  "version": "1.0.0",
+  "description": "Pump.fun Bug Bounty PoC — claim_cashback Authorization Bypass",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "exploit:dry": "node poc/exploit_claim_cashback.js",
+    "exploit:check": "node poc/exploit_claim_cashback.js --check-victim",
+    "exploit:run": "node poc/exploit_claim_cashback.js --exploit",
+    "analyze": "python3 analysis/idl_analysis.py",
+    "analyze:json": "python3 analysis/idl_analysis.py --json",
+    "binary:verify": "python3 analysis/binary_verification.py"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.95.8",
+    "@solana/spl-token": "^0.4.8"
+  },
+  "devDependencies": {
+    "@coral-xyz/anchor": "^0.30.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}

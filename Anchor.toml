@@ -1,0 +1,23 @@
+[features]
+seeds = true
+skip-lint = false
+
+[programs.devnet]
+pump = "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P"
+pump_amm = "pAMMBay6oceH9fJKBRHGP5D4bD4sWpmSwMn52FMfXEA"
+pump_fees = "pfeeUxB6jkeY1Hxd7CsFCAjcbHA9rWtchMGdZ6VojVZ"
+
+[registry]
+url = "https://api.apr.dev/v1"
+theme = "steel"
+
+[provider]
+cluster = "devnet"
+rpc = "https://api.devnet.solana.com"
+
+[tools]
+anchor_test = "anchor-test"
+metric = "cargo-metrics"
+
+[scripts]
+test = "anchor test"
